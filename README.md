@@ -1,21 +1,34 @@
-### Olá, eu sou o Juliano! 👋
+# Juliano de Souza Zarinello Júnior
 
-<p align="left"> 
-  Sou um estudante de Engenharia Mecânica na UNIFEI, apaixonado por resolver problemas complexos do mundo físico através da programação e da simulação computacional.
-</p>
+**Mechanical Engineering Student | Computational Fluid Dynamics (CFD) | Scientific Computing | Software Development**
 
----
+Sou estudante de Engenharia Mecânica em fase de conclusão na **Universidade Federal de Itajubá (UNIFEI)**, com experiência em simulação numérica, pesquisa científica, consultoria de engenharia e desenvolvimento de ferramentas computacionais aplicadas a problemas industriais.
 
-- 🔭 Atualmente sou Pesquisador Bolsista (CNPq) em Dinâmica dos Fluidos Computacional (CFD), desenvolvendo solvers de alta performance.
-- 💻 Minhas principais linguagens são **C++, Python, Fortran e SQL**.
-- 🚀 Tenho experiência prática em projetos automotivos com a equipe **Baja SAE**, onde liderei projetos e apliquei CFD para otimização de performance.
-- 🛠️ Ferramentas que eu uso no dia a dia: **SolidWorks, Ansys, Tecplot, Origin, Power BI, Git**.
-- 🌱 Estou sempre aprendendo sobre novas tecnologias, especialmente em HPC (High-Performance Computing) e Machine Learning.
-- 📫 Como me encontrar:
+## Experiência e áreas de atuação
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/julianozarinello" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="julianozarinello" height="30" width="40" /></a>
-  <a href="mailto:julianozarinello.eme@outlook.com" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/microsoft-outlook.svg" alt="julianozarinello" height="30" width="40" /></a>
-</p>
+- **CFD e pesquisa científica:** experiência como bolsista de iniciação científica (CNPq), com métodos eulerianos e lagrangeanos, métodos de partículas e vórtices, integração numérica e desenvolvimento de solvers. Coautor de trabalhos científicos na área.
+- **Consultoria de engenharia:** experiência em estudos de dispersão de gases, simulação computacional, modelagem de instalações industriais em 2D e 3D e automação de processos de engenharia.
+- **Engenharia automotiva:** três anos na equipe SACI Baja SAE, atuando em Powertrain e aplicações de CFD para sistemas de arrefecimento e desempenho veicular.
+- **Computação de alto desempenho (HPC):** interesse em computação paralela, otimização de código científico e aceleração de simulações.
+- **Desenvolvimento de software:** criação de ferramentas independentes para automação, análise de dados e aplicações de engenharia.
 
----
+## Tecnologias
+
+| Área | Ferramentas e tecnologias |
+| --- | --- |
+| Programação | Python, Fortran, C/C++, C#, MATLAB, SQL |
+| Simulação e engenharia | FDS, PyroSim, OpenFOAM, Ansys, SolidWorks Flow Simulation |
+| CAD e modelagem | SolidWorks, FreeCAD, AutoCAD, Navisworks |
+| Computação científica e HPC | Métodos numéricos, OpenMP, CUDA, Linux |
+| Dados e produtividade | Pandas, Matplotlib, Power BI, Git |
+
+## About me
+
+I am a final-stage Mechanical Engineering student at UNIFEI, Brazil, with experience in computational fluid dynamics, scientific research, industrial engineering consulting and engineering-focused software development. My interests include numerical methods, high-performance computing, simulation automation and the development of computational tools for real-world engineering problems.
+
+I am open to collaborating on research and engineering software projects, as well as professional opportunities in CFD, scientific computing, simulation and software development.
+
+## Contato / Contact
+
+- [LinkedIn](https://www.linkedin.com/in/julianozarinello)
+- [E-mail](mailto:julianozarinello.eme@outlook.com)
